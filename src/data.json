@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "name": "Adidas Prophere",
+    "price": 350,
+    "description": "The adidas Primeknit upper wraps the foot with a supportive fit.",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400"
+  },
+  {
+    "id": 2,
+    "name": "Adidas Prophere Black White",
+    "price": 450,
+    "description": "The adidas Primeknit upper wraps the foot with a supportive fit.",
+    "image": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=400"
+  },
+  {
+    "id": 3,
+    "name": "Adidas Prophere Customize",
+    "price": 375,
+    "description": "The adidas Primeknit upper wraps the foot with a supportive fit.",
+    "image": "https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=400"
+  },
+  {
+    "id": 4,
+    "name": "Adidas Super Star Red",
+    "price": 465,
+    "description": "The adidas Primeknit upper wraps the foot with a supportive fit.",
+    "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=400"
+  },
+  {
+    "id": 5,
+    "name": "Adidas Swift Run",
+    "price": 550,
+    "description": "The adidas Primeknit upper wraps the foot with a supportive fit.",
+    "image": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=400"
+  },
+  {
+    "id": 6,
+    "name": "Adidas Tenisky Super Star",
+    "price": 250,
+    "description": "The adidas Primeknit upper wraps the foot with a supportive fit.",
+    "image": "https://images.unsplash.com/photo-1587563871167-1ee9c731aefb?w=400"
+  },
+  {
+    "id": 7,
+    "name": "Adidas Ultraboost 4",
+    "price": 450,
+    "description": "The adidas Primeknit upper wraps the foot with a supportive fit.",
+    "image": "https://images.unsplash.com/photo-1539185441755-769473a23570?w=400"
+  },
+  {
+    "id": 8,
+    "name": "Adidas Yeezy 350",
+    "price": 750,
+    "description": "The adidas Primeknit upper wraps the foot with a supportive fit.",
+    "image": "https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=400"
+  },
+  {
+    "id": 9,
+    "name": "Nike Adapt BB",
+    "price": 630,
+    "description": "Nike shoe designed for unrivaled 2-way game.",
+    "image": "https://images.unsplash.com/photo-1584735175315-9d5df23be3f1?w=400"
+  },
+  {
+    "id": 10,
+    "name": "Nike Air Max 97",
+    "price": 650,
+    "description": "Nike shoe designed for unrivaled 2-way game.",
+    "image": "https://images.unsplash.com/photo-1515955656352-a1fa3ffcd111?w=400"
+  },
+  {
+    "id": 11,
+    "name": "Nike Air Max 97 Blue",
+    "price": 450,
+    "description": "Nike shoe designed for unrivaled 2-way game.",
+    "image": "https://images.unsplash.com/photo-1556906781-9a412961a28c?w=400"
+  },
+  {
+    "id": 12,
+    "name": "Nike Air Max 270 React",
+    "price": 750,
+    "description": "Nike shoe designed for unrivaled 2-way game.",
+    "image": "https://images.unsplash.com/photo-1543508282-6319a3e2621f?w=400"
+  }
+]
